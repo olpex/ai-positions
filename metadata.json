@@ -1,0 +1,9 @@
+{
+  "name": "AI Професії: Навігатор Майбутнього",
+  "description": "Інтерактивне дослідження впливу штучного інтелекту на різні професійні сфери та ринок праці.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "data_visualization",
+    "interactive_content"
+  ]
+}
